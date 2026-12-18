@@ -1,0 +1,97 @@
+
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Контакти | Piercing World</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">Piercing World</div>
+
+        <nav>
+            <ul>
+                <li><a href="index.html">Головна</a></li>
+                <li><a href="about.html">Про пірсинг</a></li>
+				<li><a href="types.html">Види пірсингу</a></li>
+                <li><a href="contacts.html">Контакти</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="contacts">
+        <h1>Контакти</h1>
+
+        <p>
+            Дякую, що завітали на мій сайт про пірсинг!
+        </p>
+
+        <p>
+            Тут ви можете дізнатися більше про мій проєкт
+            та його тематику.
+        </p>
+
+        <div class="contact-card">
+            <h2>Зв'язок зі мною</h2>
+
+            <p>Автор: власник сайту Piercing World</p>
+            <p>Тема сайту: пірсинг та самовираження</p>
+            <p>Електронна пошта: example@email.com</p>
+        </div>
+
+        <!-- Форма зворотного зв'язку -->
+        <section class="feedback">
+            <h2>Зворотний зв'язок</h2>
+            <p>Маєш запитання, відгук або пропозицію? Напиши мені!</p>
+
+            <form id="feedbackForm"
+                  action="https://formspree.io/f/xljnjkvj"
+                  method="POST">
+
+                <input type="text" id="name"
+                       name="name"
+                       placeholder="Твоє ім'я"
+                       required>
+
+                <input type="email" id="email"
+                       name="email"
+                       placeholder="Електронна пошта"
+                       required>
+
+                <select id="type" name="type" required>
+                    <option value="">Тип повідомлення</option>
+                    <option value="Коментар">Коментар</option>
+                    <option value="Відгук">Відгук</option>
+                    <option value="Пропозиція">Пропозиція</option>
+                    <option value="Скарга">Скарга</option>
+                </select>
+
+                <textarea id="message" name="message"
+                          placeholder="Текст повідомлення..."
+                          required></textarea>
+
+                <button type="submit">Надіслати</button>
+            </form>
+
+            <p id="status"></p>
+
+            <div id="messages">
+                <h2>Повідомлення відвідувачів</h2>
+            </div>
+        </section>
+
+        <a href="index.html" class="button">
+            Повернутися на головну
+        </a>
+    </main>
+
+    <footer>
+        <p>© 2026 Piercing World | Мій сайт про пірсинг</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
